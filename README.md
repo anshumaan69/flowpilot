@@ -1,36 +1,136 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FlowPilot 🚀
 
-## Getting Started
+A **production-grade SaaS Project Management & Client Portal** built using a modern full-stack setup.
 
-First, run the development server:
+FlowPilot is designed to demonstrate **real-world engineering practices** used in startups and agencies, making it ideal for **internship preparation and freelancing**.
+
+---
+
+## ✨ Features
+
+### 🔐 Authentication & Authorization
+
+* Email + Google OAuth using **NextAuth.js**
+* Role-based access control (Admin, Team Member, Client)
+* Protected routes using Next.js middleware
+
+### 📁 Project & Task Management
+
+* Create and manage projects
+* Task creation, assignment, and status tracking
+* Comment system for collaboration
+
+### 👥 Client Portal
+
+* Read-only access for clients
+* View project progress and tasks
+* Upload and download shared files
+
+### 📤 File Uploads
+
+* Secure file uploads using **UploadThing / Cloudinary**
+* Attachments for tasks and comments
+* Profile image uploads
+
+### ⚡ Performance & Security
+
+* Server-state caching with **TanStack Query**
+* API rate limiting & caching using **Upstash Redis**
+
+### 🎨 UI & UX
+
+* Responsive UI using **Tailwind CSS** and **shadcn/ui**
+* Smooth animations with **Framer Motion**
+* Accessible, clean dashboard layout
+
+### 🧠 State Management
+
+* **Zustand** for local UI state (modals, sidebar, theme)
+* **TanStack Query** for server state (projects, tasks, users)
+
+### 🚢 DevOps & Deployment
+
+* Dockerized application
+* CI/CD pipeline with **GitHub Actions**
+* Environment-based configuration
+
+---
+
+## 🛠 Tech Stack
+
+* **Frontend:** Next.js (App Router), React, TypeScript
+* **Backend:** Next.js API Routes, MongoDB, Mongoose
+* **Auth:** NextAuth.js
+* **State:** Zustand, TanStack Query
+* **Forms:** React Hook Form, Zod
+* **UI:** Tailwind CSS, shadcn/ui, Framer Motion
+* **Uploads:** UploadThing / Cloudinary
+* **Cache & Rate Limiting:** Upstash Redis
+* **DevOps:** Docker, GitHub Actions
+
+---
+
+## 📂 Project Structure
+
+```txt
+app/
+ ├─ api/            # Backend APIs
+ ├─ (auth)/         # Auth routes
+ ├─ dashboard/      # Main app UI
+ ├─ client/         # Client portal
+lib/                # Utilities (db, auth, redis)
+models/             # Mongoose schemas
+hooks/              # React Query hooks
+store/              # Zustand stores
+components/         # Reusable UI components
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/your-username/flowpilot.git
+cd flowpilot
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Setup Environment Variables
+
+Create a `.env.local` file based on `.env.example`.
+
+### 4. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📈 Learning Outcomes
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* Building a real-world SaaS with Next.js
+* Clean separation of server & client state
+* Auth, RBAC, caching, and performance optimization
+* Production-ready project structure
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📄 License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+MIT License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 👨‍💻 Author
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Anshumaan Mishra**
+B.Tech IT @ KIET Group of Institutions
+GitHub: [https://github.com/anshumaan69](https://github.com/anshumaan69)
