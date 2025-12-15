@@ -8,10 +8,10 @@ Use this as a checklist while building the project.
 
 ## ✅ Phase 0 – Planning & Setup
 
-* [ ] Initialize Next.js (App Router + TypeScript)
-* [ ] Setup Tailwind CSS
-* [ ] Install and configure shadcn/ui
-* [ ] Setup ESLint & Prettier
+* [Done] Initialize Next.js (App Router + TypeScript)
+* [Done] Setup Tailwind CSS
+* [Done] Install and configure shadcn/ui
+* [DOne] Setup ESLint & Prettier
 * [ ] Setup MongoDB Atlas connection
 * [ ] Create base folder structure
 
